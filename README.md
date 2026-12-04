@@ -44,12 +44,12 @@ Hello I'm John Louis aka Huen, a 2nd Year Informations Technology Student at the
 
 ### Skills
 
-**Languages:** C, Python, SQL, Java, PHP
-**Web:** HTML, CSS, JavaScript
-**Game Development:** JavaFX, FXGL, Maven
-**Database:** MySQL  
-**Tools** Git, GitHub
-**Concepts:** Data Structures (Linked Lists, Trees, Hash Tables,etc.) , Digital Electronics (Boolean Algebra, K-Maps) , ERD & BPMN Documentation , Object Oriented Programming
+**Languages:** C, Python, SQL, Java, PHP<br>
+**Web:** HTML, CSS, JavaScript<br>
+**Game Development:** JavaFX, FXGL, Maven<br>
+**Database:** MySQL<br>  
+**Tools**: Git, GitHub<br>
+**Concepts:** Data Structures (Linked Lists, Trees, Hash Tables,etc.) , Digital Electronics (Boolean Algebra, K-Maps) , ERD & BPMN Documentation , Object Oriented Programming<br>
 
 ---
 
@@ -57,7 +57,7 @@ Hello I'm John Louis aka Huen, a 2nd Year Informations Technology Student at the
 
 - **EcoQuest** - A 2D waste-sorting game built with JavaFX and FXGL where you sort trash, fight bosses, and level up attributes.
 - **Yosech Construction** — A PHP/MySQL web-based construction management system with three user roles (Client, Administrator, Project Manager), including dashboards, ERD, and BPMN process flow documentation.
-- **UniJoin** - An SQL join query reviewer with the goal on helping improve the skills of students taking the course Information Management II.
+- **UniJoin** - An SQL join query reviewer with the goal on helping improve the skills of students taking the course Information Management 2.
 ---
 
 ###  Connect with me
